@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[33541,["/mansula-sulvora/_next/static/chunks/0mbk94xvp7p19.js","/mansula-sulvora/_next/static/chunks/09t2isllljna7.js","/mansula-sulvora/_next/static/chunks/0d3shmwh5_nmn.js","/mansula-sulvora/_next/static/chunks/0cwsb6~f.scnj.js","/mansula-sulvora/_next/static/chunks/15u5k16au45__.js","/mansula-sulvora/_next/static/chunks/0a_liak-5dfvt.js"],"default"]
+3:I[97367,["/mansula-sulvora/_next/static/chunks/0mbk94xvp7p19.js","/mansula-sulvora/_next/static/chunks/09t2isllljna7.js","/mansula-sulvora/_next/static/chunks/0d3shmwh5_nmn.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{}],[["$","script","script-0",{"src":"/mansula-sulvora/_next/static/chunks/0cwsb6~f.scnj.js","async":true}],["$","script","script-1",{"src":"/mansula-sulvora/_next/static/chunks/15u5k16au45__.js","async":true}],["$","script","script-2",{"src":"/mansula-sulvora/_next/static/chunks/0a_liak-5dfvt.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"Ok0_IXDgsVo6dYiFFNzuG"}
+5:null

@@ -1,0 +1,37 @@
+{
+  "name": "ManSula Explore",
+  "short_name": "ManSula Explore",
+  "description": "Discover verified local shops, restaurants, groceries & more near you — commission-free. India's Local Commerce Discovery Platform.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#00ffb2",
+  "background_color": "#090c12",
+  "categories": [
+    "shopping",
+    "food",
+    "lifestyle",
+    "local"
+  ],
+  "icons": [
+    {
+      "src": "/favicons/web-app-manifest-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/favicons/web-app-manifest-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/app_logo.png",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
